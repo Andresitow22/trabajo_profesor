@@ -1,0 +1,177 @@
+starting container ver 26.07.27.01 at: Thu Dec 10 01:32:46 UTC 2026
+Setting up container filesystem
+Creating needed Directories
+Validating other directories
+The files belonging to this database system will be owned by user "postgres".
+This user must also own the server process.
+
+The database cluster will be initialized with locale "C.UTF-8".
+The default database encoding has accordingly been set to "UTF8".
+The default text search configuration will be set to "english".
+
+Data page checksums are disabled.
+
+fixing permissions on existing directory /data/database ... ok
+creating subdirectories ... ok
+selecting dynamic shared memory implementation ... posix
+selecting default max_connections ... 100
+selecting default shared_buffers ... 128MB
+selecting default time zone ... Etc/UTC
+creating configuration files ... ok
+running bootstrap script ... ok
+performing post-bootstrap initialization ... ok
+syncing data to disk ... ok
+
+
+Success. You can now start the database server using:
+
+    /usr/lib/postgresql/15/bin/pg_ctl -D /data/database -l logfile start
+
+docker : initdb: warning: enabling "trust" authentication for local connections
+En línea: 1 Carácter: 181
++ ... stado.txt"; docker logs openvas *> "$HOME\Desktop\Nueva carpeta\evide ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (initdb: warning...cal connections:String) [], RemoteExcepti 
+   on
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Setting up soft links
+initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and 
+--auth-host, the next time you run initdb.
+/usr/local/var/lib
+/usr/local/var/log
+/var/log
+Setting up logs
+Fixing local/share
+Fixing run
+Fixing /var/lib/gvm
+Preserve contents of /var/lib/gvm
+Fixing /var/lib/notus
+Fixing /var/lib/openvas
+Preserving contents of /var/lib/openvas
+Handling config files
+Fixing some permissions
+All done ... mark the container as setup and ready
+Choosing container start method from:
+ Nothing ... so we start in the default of single container mode
+Starting gvmd & openvas in a single container !!
+Starting trap for clean db exit.
+Wait for redis socket to be created...
+Testing redis status...
+Redis ready.
+Starting PostgreSQL...
+waiting for server to start....2026-12-10 01:32:49.354 UTC [125] LOG:  redirecting log output to logging collector process
+2026-12-10 01:32:49.354 UTC [125] HINT:  Future log output will appear in directory "/data/var-log/postgresql".
+ done
+server started
+pg exit with 0 .
+Checking for existing DB
+Loading Default Database
+Running first start configuration...
+Generating certs...
+Using /tmp/tmp.DQm7ysKP21 to temporarily store files.
+Creating new certificate infrastructure in automatic mode.
+Generating private key.
+Generated private key in /tmp/tmp.DQm7ysKP21/cakey.pem.
+Generating certificate.
+  Generating self signed certificate.
+Generated self signed certificate in /tmp/tmp.DQm7ysKP21/cacert.pem.
+  CA certificate generated.
+Installing certificate and key.
+Install destinations do not exist as directories, attempting to create them.
+Setting up directories
+Installed private key to /var/lib/gvm/private/CA/cakey.pem.
+Installed certificate to /var/lib/gvm/CA/cacert.pem.
+  CA certificate and key installed.
+Generating private key.
+Generated private key in /tmp/tmp.DQm7ysKP21/serverkey.pem.
+Generating certificate.
+  Generating certificate request.
+Generated certificate request in /tmp/tmp.DQm7ysKP21/serverrequest.pem.
+Signing certificate request.
+Signed certificate request in /tmp/tmp.DQm7ysKP21/serverrequest.pem with CA certificate in /var/lib/gvm/CA/cacert.pem to generate certificate in /tmp/tmp.DQm7ysKP21/servercert.pem
+  Server certificate generated.
+Installing certificate and key.
+Installed private key to /var/lib/gvm/private/CA/serverkey.pem.
+Installed certificate to /var/lib/gvm/CA/servercert.pem.
+  Server certificate and key installed.
+Generating private key.
+Generated private key in /tmp/tmp.DQm7ysKP21/clientkey.pem.
+Generating certificate.
+  Generating certificate request.
+Generated certificate request in /tmp/tmp.DQm7ysKP21/clientrequest.pem.
+Signing certificate request.
+Signed certificate request in /tmp/tmp.DQm7ysKP21/clientrequest.pem with CA certificate in /var/lib/gvm/CA/cacert.pem to generate certificate in /tmp/tmp.DQm7ysKP21/clientcert.pem
+  Client certificate generated.
+Installing certificate and key.
+Installed private key to /var/lib/gvm/private/CA/clientkey.pem.
+Installed certificate to /var/lib/gvm/CA/clientcert.pem.
+  Client certificate and key installed.
+Removing temporary directory /tmp/tmp.DQm7ysKP21.
+CREATE_EMPTY_DATABASE=false
+LOADDEFAULT=true
+########################################
+Creating a base DB from /usr/lib/base-db.xz
+########################################
+Restoring Globals.
+Creating gvmd Database.
+Restoring gvmd database.
+Unpacking base feeds data from /usr/lib/var-lib.tar.xz
+Base DB and feeds collected on:
+Tue Oct  6 03:32:06 UTC 2026
+Migrate the database if needed.
+Updating NVTs and other data
+This could take a while if you are not using persistent storage for your NVTs
+ or this is the first time pulling to your persistent storage.
+ the time will be mostly dependent on your available bandwidth.
+Checking age of current data feeds from Greenbone.
+ImageFeeds=1791257991
+InstalledFeeds=1791257526
+Updating local feeds with newer image feeds.
+Syncing all feeds from GB
+Synchronizing the Notus feed from Immauss Cybersecurity
+And all others from the GB Community feed
+Running as root. Switching to user 'gvm' and group 'gvm'.
+Trying to acquire lock on /var/lib/openvas/feed-update.lock
+Acquired lock on /var/lib/openvas/feed-update.lock
+Ôáï Downloading Notus files from rsync://rsync.immauss.com/feeds/notus/ to 
+/var/lib/notusÔáï Downloading NASL files from 
+rsync://feed.community.greenbone.net/community/vulnerability-feed/25.0/vt-data/n
+asl/ to /var/lib/openvas/pluginsReleasing lock on /var/lib/openvas/feed-update.lock
+Trying to acquire lock on /var/lib/gvm/feed-update.lock
+Acquired lock on /var/lib/gvm/feed-update.lock
+Ôáï Downloading SCAP data from 
+rsync://feed.community.greenbone.net/community/vulnerability-feed/25.0/scap-data
+/ to /var/lib/gvm/scap-dataÔáï Downloading CERT-Bund data from 
+rsync: getaddrinfo: feed.community.greenbone.net 873: Name or service not known
+rsync error: error in socket IO (code 10) at clientserver.c(141) 
+[Receiver=3.4.1]
+
+rsync: getaddrinfo: feed.community.greenbone.net 873: Name or service not known
+rsync error: error in socket IO (code 10) at clientserver.c(141) 
+[Receiver=3.4.1]
+
+rsync://feed.community.greenbone.net/community/vulnerability-feed/25.0/cert-data
+/ to /var/lib/gvm/cert-dataÔáï Downloading gvmd data from 
+rsync://feed.community.greenbone.net/community/data-feed/25.0/ to 
+/var/lib/gvm/data-objects/gvmdReleasing lock on /var/lib/gvm/feed-update.lock
+Container stopped, performing shutdown
+#################################
+Dumping all logs
+#################################
+==> /var/log/gvm/gvmd.log <==
+md   main:MESSAGE:2026-12-10 01h40.08 utc:398:    Greenbone Vulnerability Manager version 26.34.0 (DB revision 280)
+md   main:   INFO:2026-12-10 01h40.08 utc:398:    Migrating database.
+md   main:   INFO:2026-12-10 01h40.08 utc:398: gvmd: databases are already at the supported version
+
+==> /var/log/gvm/healthchecks.log <==
+
+==> /var/log/gvm/notus-scanner.log <==
+
+==> /var/log/gvm/openvas.log <==
+
+==> /var/log/gvm/ospd-openvas.log <==
+
+==> /var/log/gvm/redis-server.log <==
+Log dump complete
+killing gvmd
